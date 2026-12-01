@@ -15,13 +15,13 @@ function compare(top, bottom) {
         weight: bottom.weight,
     };
 }
-const resultCompare = compare({ name: "Mariya", color: "white" }, { position: 1, weight: 60 });
+const resultCompare = compare({ name: "ivan", color: "white" }, { position: 1, weight: 76 });
 console.log("Завдання 2:", resultCompare);
 // Завдання 3
 function merge(objA, objB) {
     return Object.assign({}, objA, objB);
 }
-const resultMerge = merge({ name: "Mariya" }, { age: 15 });
+const resultMerge = merge({ name: "ivan" }, { age: 12 });
 console.log("Завдання 3:", resultMerge);
 class Component {
     constructor(props) {
