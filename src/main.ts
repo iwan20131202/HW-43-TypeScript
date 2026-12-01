@@ -31,8 +31,8 @@ function compare(
 }
 
 const resultCompare = compare(
-  { name: "Mariya", color: "white" },
-  { position: 1, weight: 60 },
+  { name: "ivan", color: "white" },
+  { position: 1, weight: 76 },
 );
 
 console.log("Завдання 2:", resultCompare);
@@ -43,7 +43,7 @@ function merge<T extends object, U extends object>(objA: T, objB: U): T & U {
   return Object.assign({}, objA, objB);
 }
 
-const resultMerge = merge({ name: "Mariya" }, { age: 15 });
+const resultMerge = merge({ name: "ivan" }, { age: 12 });
 
 console.log("Завдання 3:", resultMerge);
 
