@@ -1,4 +1,4 @@
-// Завдання 1
+//1
 function getPromise(): Promise<(string | number)[]> {
   return new Promise((resolve) => {
     resolve(["Text", 50]);
